@@ -77,6 +77,10 @@ of the same person captured at different ages.
 
 ### Face Recognition
 
+<p align="center">
+  <img src="images/face.jpg" width="400">
+</p>
+
 Face recognition is a computer vision and biometric technique used to
 determine whether two face images belong to the same person or to
 identify a person from a collection of known faces.
